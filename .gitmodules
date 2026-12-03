@@ -16,3 +16,6 @@
 [submodule "mailmaster"]
 	path = mailmaster
 	url = ssh://aur@aur.archlinux.org/mailmaster.git
+[submodule "huncrow"]
+	path = huncrow
+	url = ssh://aur@aur.archlinux.org/huncrow.git
