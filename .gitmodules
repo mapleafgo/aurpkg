@@ -19,3 +19,6 @@
 [submodule "huncrow"]
 	path = huncrow
 	url = ssh://aur@aur.archlinux.org/huncrow.git
+[submodule "huncrow-bin"]
+	path = huncrow-bin
+	url = ssh://aur@aur.archlinux.org/huncrow-bin.git
